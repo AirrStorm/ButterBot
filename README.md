@@ -45,7 +45,7 @@ A look at how he goes together: wiring runs up through the hollow stem and into 
  
 ![Head and face detail](images/head-face-detail.jpg)
  
-## ⚠️ Uploading the Code (Read This!)
+## ⚠️ Uploading the Code
  
 The firmware uses Bluepad32, so you **must** pick the right board in the Arduino IDE or the upload and Bluetooth gamepad won't work properly.
  
