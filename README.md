@@ -65,7 +65,7 @@ Inside that section, pick **ESP32 Dev Module**.
  
 ## 📖 Full Build Guide
  
-The step-by-step instructions are in the guide: **[Project_Guide.pdf](Project_Guide.pdf)**
+The step-by-step instructions are in the guide: **[Project Guide.pdf](Project%20Guide.pdf)**
  
 - Full bill of materials and sourcing tips
 - 3D-printed parts list
